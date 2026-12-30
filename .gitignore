@@ -1,2 +1,7 @@
 /archive
 /gonon_code
+.venv/
+.idea/
+.DS_Store
+__pycache__/
+*.egg-info/
